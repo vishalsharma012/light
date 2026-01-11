@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>City Light | Premium Decorative &amp; Electrical Lights</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style type="text/tailwindcss">
+        @layer base {
+            :root {
+                --primary: #FFD700;
+                --primary-dark: #E6C200;
+                --whatsapp: #25D366;
+                --bg-light: #FFFFFF;
+                --bg-accent: #FFFDF0;
+            }
+        }
+        @layer components {
+            .glow-hover {
+                @apply transition-all duration-300;
+            }
+            .glow-hover:hover {
+                box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+                transform: translateY(-4px);
+            }
+            .masonry-item {
+                @apply relative overflow-hidden rounded-2xl transition-all duration-500 cursor-pointer;
+            }
+            .masonry-item:hover {
+                @apply shadow-[0_0_30px_rgba(255,215,0,0.3)];
+            }
+            .masonry-item:hover img {
+                @apply scale-110;
+            }
+            .masonry-item:hover .item-overlay {
+                @apply opacity-100;
+            }
+            .hide-scrollbar::-webkit-scrollbar {
+                display: none;
+            }
+            .hide-scrollbar {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
+            @keyframes scroll {
+                0% { transform: translateX(0); }
+                100% { transform: translateX(calc(-50% - 1rem)); }
+            }
+            .animate-scroll {
+                animation: scroll 40s linear infinite;
+            }
+            .animate-scroll:hover {
+                animation-play-state: paused;
+            }
+            .glow-button {
+                box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            }
+            .glow-button:hover {
+                box-shadow: 0 0 40px rgba(255, 215, 0, 0.8);
+            }
+            .mobile-menu {
+                transition: all 0.3s ease-in-out;
+            }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFD700",
+                        "whatsapp": "#25D366",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-white font-display text-slate-800">
+<header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-lg border-b border-slate-100">
+<div class="max-w-[1280px] mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="text-primary flex items-center justify-center bg-slate-900 p-1.5 rounded-lg">
+<span class="material-symbols-outlined text-2xl">lightbulb</span>
+</div>
+<h1 class="text-2xl font-black tracking-tight text-slate-900 uppercase">City <span class="text-primary">Light</span></h1>
+</div>
+
+<!-- Mobile Menu Button -->
+<button id="mobile-menu-button" class="md:hidden text-slate-900 focus:outline-none">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+<nav id="desktop-nav" class="hidden md:flex items-center gap-10">
+<a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="index.html">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="product.html">Products</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="service.html">Service</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+</nav>
+
+<!-- Mobile Menu (Hidden by default) -->
+<div id="mobile-menu" class="mobile-menu absolute top-20 left-0 w-full bg-white shadow-lg py-4 px-6 hidden md:hidden">
+    <div class="flex flex-col space-y-4">
+        <a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="index.html">Home</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="product.html">Products</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="service.html">Service</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="hidden md:flex items-center gap-4">
+<a href="https://wa.me/919461378775" target="_blank" class="bg-whatsapp hover:bg-green-600 text-white px-6 py-2.5 rounded-full text-sm font-extrabold transition-all flex items-center gap-2 shadow-lg shadow-green-100">
+<span class="material-symbols-outlined text-lg">chat</span>
+                    WhatsApp Now
+                </a>
+</div>
+</div>
+</header>
+<main>
+<section class="relative pt-16 pb-24 md:pt-24 md:pb-32 overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-primary/5 -z-10 skew-x-12 translate-x-1/4"></div>
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col gap-8">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-slate-900 text-xs font-bold uppercase tracking-widest">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                            Premium Lighting Collection
+                        </div>
+<h2 class="text-5xl md:text-7xl font-extrabold leading-[1.1] text-slate-900">
+                            Brighten Your Home with <span class="text-primary underline decoration-slate-900 underline-offset-8">Premium</span> Decorative &amp; Electrical Lights
+                        </h2>
+<p class="text-lg text-slate-600 max-w-[540px] leading-relaxed">
+                            Transform your living spaces with City Light's exclusive range of high-end chandeliers, energy-efficient LEDs, and designer electrical fittings.
+                        </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<a href="product.html"><button class="bg-slate-900 hover:bg-slate-800 text-white px-10 py-4 rounded-xl font-bold text-base transition-all shadow-xl shadow-slate-200">
+                                View Collection
+                            </button></a>
+<a href="tel:9461378775"><button class="bg-white border-2 border-slate-100 hover:border-primary text-slate-800 px-10 py-4 rounded-xl font-bold text-base transition-all flex items-center gap-2">
+<span class="material-symbols-outlined">call</span>
+                                Contact Sales
+                            </button></a>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full opacity-30"></div>
+<div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-8 border-white aspect-square bg-cover bg-center" style="background-image: url('p1.jpg')">
+</div>
+<div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-2xl border border-slate-50 flex items-center gap-4">
+<div class="w-12 h-12 bg-primary flex items-center justify-center rounded-xl">
+<span class="material-symbols-outlined text-slate-900">star</span>
+</div>
+<div>
+<p class="text-lg font-black text-slate-900">5,000+</p>
+<p class="text-xs text-slate-500 font-bold uppercase tracking-tighter">Happy Homeowners</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-50">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="text-center mb-16">
+<h3 class="text-primary font-black uppercase tracking-[0.3em] text-sm mb-4">Our Catalog</h3>
+<h4 class="text-4xl md:text-5xl font-black text-slate-900">Featured Categories</h4>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<div class="group bg-white rounded-3xl overflow-hidden glow-hover border border-slate-100">
+<div class="aspect-[4/3] bg-cover bg-center overflow-hidden" style="background-image: url('e1.jpg')"></div>
+<div class="p-8">
+<h5 class="text-2xl font-black mb-3">Eco-Friendly LEDs</h5>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">High-performance energy saving solutions for modern interiors.</p>
+<a class="text-slate-900 font-extrabold flex items-center gap-2 hover:gap-4 transition-all" href="product.html">
+                                Explore LEDs <span class="material-symbols-outlined text-primary">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="group bg-white rounded-3xl overflow-hidden glow-hover border border-slate-100">
+<div class="aspect-[4/3] bg-cover bg-center overflow-hidden" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKvYGwlMI4RFEuQkgwiKte7otm7vW2kpY5CUryMCmerQ0sbp16czq3ShW7hxSXHDEWguN9oP4M6brCGTLP0YzqU8IL5nshCmRI3Qd-YjKHMjhzUhUMjXR5-Kq7C1bUQklLU2BZfdpYP2xuvnS92XI__tcyEreDe_RQxK0hr26JN88oaqqvc3QBp6piHsX7TYFbwAt9VOVWOY3UcNN-iVQRU_8BLzURCwpdISeLRuZGuX3yFmEwneIimbmn9q-fvRbXt1u3TjZjABs')"></div>
+<div class="p-8">
+<h5 class="text-2xl font-black mb-3">Chandeliers</h5>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">Exquisite statement pieces that define luxury living rooms.</p>
+<a class="text-slate-900 font-extrabold flex items-center gap-2 hover:gap-4 transition-all" href="product.html">
+                                Explore Collection <span class="material-symbols-outlined text-primary">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="group bg-white rounded-3xl overflow-hidden glow-hover border border-slate-100">
+<div class="aspect-[4/3] bg-cover bg-center overflow-hidden" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVND5ZjXuiggkJSObdrt4MJR_tZjwssVL4vkOiFtedLAwG1yESeCu3b7nQTM0U9sOwpOqNISNymgfyhNteBdukQdtgXF8zt85Js2yXmTUH5vhVm9rGiURJJ4uNjd5GIMmSZvRAHGSSKpI9jYravK7S4wouNDLEfCqztrptx9Wsi-h69O9MEzZR7YhqArY87Z0ZrmqOq8CcZBQRDEUyJs9iuq2Vw_ihUexsV6FHxruLG4TIxal08X_62sgju1q-zg3_UWrzLjZVZ2Y')"></div>
+<div class="p-8">
+<h5 class="text-2xl font-black mb-3">Modern Switches</h5>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">Premium modular switches and sockets with sleek finishes.</p>
+<a class="text-slate-900 font-extrabold flex items-center gap-2 hover:gap-4 transition-all" href="product.html">
+                                View Switches <span class="material-symbols-outlined text-primary">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="lg:w-1/3">
+<h3 class="text-primary font-black uppercase tracking-widest text-sm mb-4">The City Light Advantage</h3>
+<h4 class="text-4xl font-black text-slate-900 mb-6 leading-tight">Why Choose City Light for Your Home?</h4>
+<p class="text-slate-500 mb-8">We combine years of electrical expertise with the latest design trends to provide unparalleled value.</p>
+<div class="bg-primary/5 p-8 rounded-2xl border-l-4 border-primary">
+<p class="text-slate-900 font-bold italic">"Light is the first element of design; without it, there is no color, form, or texture."</p>
+</div>
+</div>
+<div class="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="p-8 bg-white border border-slate-100 rounded-2xl shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">verified</span>
+<h5 class="text-xl font-bold mb-3">Premium Quality</h5>
+<p class="text-sm text-slate-500 leading-relaxed">Every product undergoes rigorous testing to ensure durability and aesthetic perfection.</p>
+</div>
+<div class="p-8 bg-white border border-slate-100 rounded-2xl shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">design_services</span>
+<h5 class="text-xl font-bold mb-3">Expert Advice</h5>
+<p class="text-sm text-slate-500 leading-relaxed">Our consultants help you choose the right lumens and warmth for every specific room.</p>
+</div>
+<div class="p-8 bg-white border border-slate-100 rounded-2xl shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">energy_savings_leaf</span>
+<h5 class="text-xl font-bold mb-3">Energy Saving</h5>
+<p class="text-sm text-slate-500 leading-relaxed">Specialized in smart LED solutions that reduce your electricity bills by up to 80%.</p>
+</div>
+<div class="p-8 bg-white border border-slate-100 rounded-2xl shadow-sm hover:shadow-xl hover:shadow-primary/5 transition-all">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">engineering</span>
+<h5 class="text-xl font-bold mb-3">Full Installation</h5>
+<p class="text-sm text-slate-500 leading-relaxed">Professional installation service by certified electrical technicians for all fixtures.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-50">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="flex flex-col items-center text-center mb-16">
+<h3 class="text-primary font-black uppercase tracking-[0.3em] text-sm mb-4">Virtual Showroom</h3>
+<h4 class="text-4xl md:text-5xl font-black text-slate-900 mb-6">Experience in 360°</h4>
+<p class="text-slate-600 max-w-2xl leading-relaxed text-lg">
+                        Step inside the world of City Light from anywhere. Explore our massive collection of premium fixtures, test lighting atmospheres, and walk through our aisles from the comfort of your home.
+                    </p>
+</div>
+<div class="relative w-full aspect-[21/9] min-h-[450px] rounded-[3rem] overflow-hidden shadow-2xl group border-[12px] border-white">
+<div class="absolute inset-0 bg-cover bg-center blur-[2px] scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKvYGwlMI4RFEuQkgwiKte7otm7vW2kpY5CUryMCmerQ0sbp16czq3ShW7hxSXHDEWguN9oP4M6brCGTLP0YzqU8IL5nshCmRI3Qd-YjKHMjhzUhUMjXR5-Kq7C1bUQklLU2BZfdpYP2xuvnS92XI__tcyEreDe_RQxK0hr26JN88oaqqvc3QBp6piHsX7TYFbwAt9VOVWOY3UcNN-iVQRU_8BLzURCwpdISeLRuZGuX3yFmEwneIimbmn9q-fvRbXt1u3TjZjABs')"></div>
+<div class="absolute inset-0 bg-black/30"></div>
+<div class="absolute inset-0 z-10 flex flex-col items-center justify-center">
+<div class="absolute top-1/4 left-1/4 animate-bounce text-white drop-shadow-lg">
+<span class="material-symbols-outlined text-4xl opacity-80">info</span>
+</div>
+<div class="absolute bottom-1/3 right-1/4 animate-pulse text-white drop-shadow-lg">
+<span class="material-symbols-outlined text-4xl opacity-80">ads_click</span>
+</div>
+<div class="text-center p-8 bg-black/20 backdrop-blur-md rounded-3xl border border-white/20">
+<div class="mb-6 flex justify-center">
+<div class="w-20 h-20 bg-primary/90 text-slate-900 rounded-full flex items-center justify-center glow-button transition-all duration-500 cursor-pointer">
+<span class="material-symbols-outlined text-5xl">360</span>
+</div>
+</div>
+<h5 class="text-white text-3xl font-black mb-6">Ready to start the tour?</h5>
+<a href="https://www.google.com/maps/place/%F0%9D%97%96%F0%9D%97%B6%F0%9D%98%81%F0%9D%98%86+%F0%9D%97%B9%F0%9D%97%B6%F0%9D%97%B4%F0%9D%97%B5%F0%9D%98%81%F0%9D%98%80+-/@27.6144994,75.1436375,3a,75y,60h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIDmiYyJXw!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAPRy3c_AVF2YA3xT_v89Cc5zlG7yf-jSREFRnXhyCcnrhn9cLxr9jaAKTDMZEDV6uzqPY6oFNJskYioeWOw8Ul9W-uIqaOEOXrAJ1QVz5mBzfpXaGSbc8wRSi4Vrx-p7kP4T20hx1fI%3Dw900-h600-k-no-pi0-ya58.200000047683716-ro0-fo100!7i5376!8i2688!4m9!3m8!1s0x396ca5f7e26ce113:0x65aae84a456f7100!8m2!3d27.614252!4d75.143692!10e5!14m1!1BCgIgARICCAI!16s%2Fg%2F11hz15vn6x?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D"><button class="glow-button bg-primary hover:bg-white text-slate-900 px-12 py-5 rounded-2xl font-black text-xl transition-all flex items-center gap-3 mx-auto">
+<span class="material-symbols-outlined">explore</span>
+                                Start Virtual Tour
+                            </button></a>
+</div>
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-4 text-white/70 text-sm font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined">mouse</span>
+                            Drag to rotate view
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-950 text-white">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="text-center mb-16">
+<h3 class="text-4xl md:text-5xl font-black">Visual Inspiration</h3>
+<p class="text-slate-400 mt-4 max-w-xl mx-auto">Discover a diverse collection of glowing masterpieces, from grand chandeliers to modern LED art.</p>
+</div>
+<div class="columns-1 sm:columns-2 lg:columns-4 gap-4 space-y-4">
+<div class="masonry-item break-inside-avoid">
+<img alt="Modern Sconce" class="w-full h-auto object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj4I6tEJMSu4lrQqW0YMr_9NdqqgstF_BjgHSNiypJi-kGs2O8GfAdx-BdH5V9PE61Rj4VUBen5OztzAAejCvyYypUNZPmGgqKVdpSUJS8-Qd0v0TIIIe6sprc-1O6OYrI4OfFJJAHu8hy2z324D2D15kyNMk6lsKWRDA7mwNCqR4y3a1RAbu7Fglz5m9m3sBas4E4QudGMVczUoXjpJdSiGdmSUACt0mdjGbco4TF08_Rd7vBCRMsfCtVUm9oyAL4lUjJdKh34uk"/>
+<div class="item-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-1">Decorative Art</span>
+<h6 class="font-bold">Glowing Wall Sconce</h6>
+</div>
+</div>
+<div class="masonry-item break-inside-avoid">
+<img alt="Hanging Pendants" class="w-full h-auto object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9u2qzfzBbx2hPGi3c2X4mT7lC3Zz068Lxs2mI0-eHoA_mBZanQAVe9VDFu5FXLzH5dyFhFIC8hGKzjmMJmvg61Hb86ItCDKXDRoSs_cU7oYowjSDy7qoeYfrF0twjHsYZ1wEUGSbBs4HlfTzt_MZrb4d4EPMLPytQD3RfGxxJ4lraqdB8DQSd50mY7RtrjroIeRAFFE_QSE7uAqhmzBuKzTMCwRJZDFujC78j4c5aCt0FxU30y4ba6XkiMfhtpvMp6_7B9JZgn_0"/>
+<div class="item-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-1">Kitchen Lighting</span>
+<h6 class="font-bold">Glass Pendants</h6>
+</div>
+</div>
+<div class="masonry-item break-inside-avoid">
+<img alt="Grand Chandelier" class="w-full h-auto object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKvYGwlMI4RFEuQkgwiKte7otm7vW2kpY5CUryMCmerQ0sbp16czq3ShW7hxSXHDEWguN9oP4M6brCGTLP0YzqU8IL5nshCmRI3Qd-YjKHMjhzUhUMjXR5-Kq7C1bUQklLU2BZfdpYP2xuvnS92XI__tcyEreDe_RQxK0hr26JN88oaqqvc3QBp6piHsX7TYFbwAt9VOVWOY3UcNN-iVQRU_8BLzURCwpdISeLRuZGuX3yFmEwneIimbmn9q-fvRbXt1u3TjZjABs"/>
+<div class="item-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-1">Luxury Collection</span>
+<h6 class="font-bold">Crystal Palace Chandelier</h6>
+</div>
+</div>
+<div class="masonry-item break-inside-avoid">
+<img alt="LED Art" class="w-full h-auto object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWh0XBVVo3jr78la_U0NMBPvh2hAEnAWJ3I8j3BTMbs9iBAXcn3e-RddYTLhX_oXyg5s6ob5gNvVKXYLQ5sFyWMx_oejlYZMOSLs_zzIaWyR7DXUtrZUvDVSQyL9UVWVMm3TjJEJA9iTh9Jv_p6Wu5V2heG6_-vn4wCgl3D8EbU2VW4IUYB9eIoVPXSbuZF4OE-BVdNAam9Xjw7kUUpUllXWFxlUDgxcVQXt1UAf69qFwfvJuxBJf4hWSebvAQArXe5rYCM669xU4"/>
+<div class="item-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-1">Smart LED</span>
+<h6 class="font-bold">Glowing LED Installation</h6>
+</div>
+</div>
+<div class="masonry-item break-inside-avoid">
+<img alt="Living Room Chandelier" class="w-full h-auto object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI2gPbvklcXOxRZoqwYTWIeGfw0wveQpSIdVdfQyK0kDPFG94R330qbWhqu6Ta7FmCuKCDakTcuqRWpjErxsTKuICWNSCgk-i28G1LbUrNlBQ3sF8pI9rF3ZSgXDmufjJQeHdkzl9BViwm5SWk6BOv4joGBYwqTepK4oc9Wi5QwiiioEenqqHtV-dJwq0kSKCFUyy0_YI6a1xmgovY6kKSwtgSQ6dV8p8kBgdGRsspNohWMmZMUzTJ_GAIO7A-NU_YGPVinKOmMWY"/>
+<div class="item-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-1">Ambiance</span>
+<h6 class="font-bold">Warm Gold Centerpiece</h6>
+</div>
+</div>
+<div class="masonry-item break-inside-avoid">
+<img alt="Modern Tubes" class="w-full h-auto object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3IdKmRNd2K7s0PFKefFRbz6y8wSStWFolbUgCciyQO97xBTOaPdxrOmazldHJdo5aWOE2jrwd-XFuPFjS499Czll44CTs7VVeEbYgbvwi_yP8MGSEHQVGnZCnv4E9Jlm0VCqwf4GsyCRThDQAGVPXucll35i88IDL1Ot3MYjGKRY90KuBKQEeGJ2gthAHs4kn4ZEDBgOoQ2gI1KEmIiVHqBU7c4rpuxNtSUbYGXAsHMAew8HLkkdTXQTW55SwkzNNZFlZ9QLDF3I"/>
+<div class="item-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-1">Industrial</span>
+<h6 class="font-bold">Minimalist Light Tubes</h6>
+</div>
+</div>
+<div class="masonry-item break-inside-avoid">
+<img alt="Workspace Lighting" class="w-full h-auto object-cover transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArXByV5_ZwOtJP0B0YK1Rn4ohatNdIQbZMZILUqR8pNJvjZ85LWB8g66bX_sydiuGTyQAoPjwUsYDYNJbVJqOeR0fUroFH2FAx9-nUrMnA1wtSitHASkDEy7FC4gzNiqasFB9S9ORdN-YZ0PHHloZ-fNP-qynoeyc3aCNZelIB19P5CGAQyfseCSeJWbzJidnWOmciDZgQc8SEuWW67ElGPLf51RPTvWMgBkxWCfgon0sZJJgsJ3e5bvc6CbYfMGxPPH0bSQFLcLg"/>
+<div class="item-overlay absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 transition-opacity duration-300 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-1">Office</span>
+<h6 class="font-bold">Focus Pendant Series</h6>
+</div>
+</div>
+<div class="masonry-item break-inside-avoid">
+<div class="aspect-[3/4] bg-gradient-to-br from-primary/20 to-slate-900 flex items-center justify-center p-8 text-center border border-white/10 rounded-2xl">
+<div>
+<h6 class="text-2xl font-black mb-4">Want More Inspiration?</h6>
+<button class="bg-primary text-slate-900 px-6 py-3 rounded-xl font-bold text-sm hover:scale-105 transition-transform">Download Catalog</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white overflow-hidden">
+<div class="max-w-[1280px] mx-auto px-6 mb-16 text-center">
+<h3 class="text-primary font-black uppercase tracking-[0.3em] text-sm mb-4">Testimonials</h3>
+<h4 class="text-4xl md:text-5xl font-black text-slate-900">What Our Clients Say</h4>
+</div>
+<div class="relative flex overflow-x-hidden">
+<!-- Duplicated content for seamless loop -->
+<div class="animate-scroll flex gap-8 py-4 whitespace-nowrap">
+<!-- Original reviews -->
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "The crystal chandelier we purchased is the highlight of our home. The quality is exceptional and the glow it creates is magical."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">David Henderson</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Architect</p>
+</div>
+</div>
+</div>
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "City Light provides the most premium service. Their LED solutions have significantly reduced our power bills while looking stunning."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">Sarah Jenkins</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Home Owner</p>
+</div>
+</div>
+</div>
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "Incredible collection! I found unique wall sconces that I couldn't find anywhere else. The staff was very knowledgeable."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">Michael Chen</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Interior Designer</p>
+</div>
+</div>
+</div>
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "The installation service was professional and clean. They handled our delicate chandelier with extreme care. Highly recommended."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">Eleanor Vance</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Luxury Realtor</p>
+</div>
+</div>
+</div>
+
+<!-- Duplicated reviews for seamless loop -->
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "The crystal chandelier we purchased is the highlight of our home. The quality is exceptional and the glow it creates is magical."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">David Henderson</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Architect</p>
+</div>
+</div>
+</div>
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "City Light provides the most premium service. Their LED solutions have significantly reduced our power bills while looking stunning."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">Sarah Jenkins</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Home Owner</p>
+</div>
+</div>
+</div>
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "Incredible collection! I found unique wall sconces that I couldn't find anywhere else. The staff was very knowledgeable."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">Michael Chen</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Interior Designer</p>
+</div>
+</div>
+</div>
+<div class="w-[400px] bg-white border border-slate-100 p-8 rounded-3xl shadow-sm flex-shrink-0">
+<div class="flex gap-1 mb-4 text-primary">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-slate-600 font-medium mb-8 whitespace-normal leading-relaxed">
+                            "The installation service was professional and clean. They handled our delicate chandelier with extreme care. Highly recommended."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 border-2 border-primary/20 overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400">person</span>
+</div>
+<div>
+<p class="font-black text-slate-900">Eleanor Vance</p>
+<p class="text-xs text-slate-500 font-bold uppercase">Luxury Realtor</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="bg-primary rounded-[3rem] p-12 md:p-24 text-center relative overflow-hidden">
+<div class="absolute -top-24 -left-24 w-64 h-64 bg-white/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-24 -right-24 w-64 h-64 bg-white/20 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<h4 class="text-4xl md:text-6xl font-black text-slate-900 mb-8 leading-tight">Ready to Light Up Your Space?</h4>
+<p class="text-xl text-slate-800 font-medium mb-12 max-w-2xl mx-auto opacity-80">Book a free consultation with our lighting experts today and get a personalized quote.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<a href="https://wa.me/919461378775"><button class="bg-slate-900 text-white px-12 py-5 rounded-2xl font-black text-lg shadow-2xl hover:bg-slate-800 transition-all">
+                                Request a Quote
+                            </button></a>
+<a href="contact.html"><button class="bg-white text-slate-900 px-12 py-5 rounded-2xl font-black text-lg shadow-xl hover:bg-slate-50 transition-all">
+                                Find a Store
+                            </button></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-slate-50 pt-24 pb-12 border-t border-slate-200">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-8">
+<div class="text-primary flex items-center justify-center bg-slate-900 p-1 rounded-lg">
+<span class="material-symbols-outlined text-xl">lightbulb</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-slate-900 uppercase">City <span class="text-primary">Light</span></h2>
+</div>
+<p class="text-slate-500 leading-relaxed mb-8">
+                        The ultimate destination for premium decorative and electrical lighting solutions since 1995.
+                    </p>
+<div class="flex flex-wrap gap-3">
+<!-- Updated Social Media Icons -->
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#E4405F] transition-colors" href="https://www.instagram.com/citylightssikar" title="Instagram">
+    <i class="fab fa-instagram text-slate-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#1877F2] transition-colors" href="https://www.facebook.com/Citylightsikar/" title="Facebook">
+    <i class="fab fa-facebook-f text-slate-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#FF0000] transition-colors" href="https://www.youtube.com/@citylightsikar4899" title="YouTube">
+    <i class="fab fa-youtube text-slate-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#000000] transition-colors" href="#" title="X (Twitter)">
+    <i class="fab fa-twitter text-slate-900"></i>
+</a>
+</div>
+</div>
+<div>
+<h6 class="font-black text-slate-900 mb-8 uppercase tracking-widest text-xs">Products</h6>
+<ul class="space-y-4 text-slate-500 font-medium">
+<li><a class="hover:text-primary transition-colors" href="product.html">Chandeliers</a></li>
+<li><a class="hover:text-primary transition-colors" href="product.html">LED Panels</a></li>
+<li><a class="hover:text-primary transition-colors" href="product.html">Wall Lights</a></li>
+<li><a class="hover:text-primary transition-colors" href="product.html">Modern Switches</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-black text-slate-900 mb-8 uppercase tracking-widest text-xs">Help &amp; Support</h6>
+<ul class="space-y-4 text-slate-500 font-medium">
+<li><a class="hover:text-primary transition-colors" href="#">Installation Guide</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Warranty Policy</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Store Locator</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-black text-slate-900 mb-8 uppercase tracking-widest text-xs">Newsletter</h6>
+<p class="text-sm text-slate-500 mb-6 leading-relaxed">Join for updates on new collections and exclusive offers.</p>
+<div class="relative">
+<input class="w-full bg-white border border-slate-200 rounded-xl px-5 py-4 focus:outline-none focus:ring-2 focus:ring-primary/50" placeholder="Email address" type="email"/>
+<button class="absolute right-2 top-2 bottom-2 bg-primary text-slate-900 px-4 rounded-lg font-bold text-sm">Join</button>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-sm text-slate-400">© 2026 City Light Electricals. All rights reserved.</p>
+<div class="flex gap-8 text-sm font-bold text-slate-400">
+<a class="hover:text-slate-900 transition-colors" href="#">Privacy</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Terms</a>
+<a class="hover:text-slate-900 transition-colors" href="#">Cookies</a>
+</div>
+</div>
+</div>
+</footer>
+<a class="fixed bottom-8 right-8 z-[100] bg-whatsapp text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl transition-all hover:scale-110 active:scale-95 group" href="https://wa.me/919461378775" target="_blank">
+<span class="material-symbols-outlined text-4xl">chat</span>
+<div class="absolute right-full mr-6 bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all whitespace-nowrap">
+<p class="text-sm font-extrabold">Need Help? Chat Now!</p>
+<div class="absolute top-1/2 -translate-y-1/2 -right-2 w-4 h-4 bg-slate-900 rotate-45"></div>
+</div>
+</a>
+
+<script>
+    // Mobile Menu Toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(event) {
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        
+        if (!mobileMenu.contains(event.target) && !mobileMenuButton.contains(event.target)) {
+            mobileMenu.classList.add('hidden');
+        }
+    });
+</script>
+
+</body>
+</html>

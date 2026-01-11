@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>City Light Services - Premium Lighting Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2b90d",
+                        "brand-dark": "#1a1a1a",
+                        "brand-gray": "#f8f9fa",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .light-beam {
+                background: radial-gradient(circle at 50% -20%, rgba(242, 185, 13, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+            }
+            .card-hover {
+                @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/10;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white font-display text-brand-dark selection:bg-primary/30">
+<header class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-gray-100">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-1.5 rounded-lg text-white">
+<span class="material-symbols-outlined block text-2xl">light_mode</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tight text-brand-dark">CITY<span class="text-primary">LIGHT</span></h1>
+</div>
+
+<!-- Mobile Menu Button -->
+<button id="mobile-menu-button" class="md:hidden text-brand-dark focus:outline-none">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+<nav id="desktop-nav" class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="product.html">Products</a>
+<a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="service.html">Services</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+</nav>
+
+<!-- Mobile Menu (Hidden by default) -->
+<div id="mobile-menu" class="absolute top-20 left-0 w-full bg-white shadow-lg py-4 px-8 hidden md:hidden border-t border-gray-100">
+    <div class="flex flex-col space-y-4">
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="product.html">Products</a>
+        <a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="service.html">Services</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="hidden md:flex items-center gap-4">
+<a class="hidden sm:flex items-center gap-2 bg-brand-dark text-white px-5 py-2.5 rounded-full text-sm font-bold hover:bg-gray-800 transition-all" href="https://wa.me/919461378775">
+<span class="material-symbols-outlined text-lg">chat</span>
+                        Contact Us
+                    </a>
+</div>
+</div>
+</div>
+</header>
+<main>
+<section class="relative pt-20 pb-16 overflow-hidden light-beam">
+<div class="max-w-7xl mx-auto px-4 md:px-8 text-center relative z-10">
+<span class="inline-block px-4 py-1.5 bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase rounded-full mb-6">Our Expertise</span>
+<h1 class="text-4xl md:text-6xl font-black text-brand-dark leading-tight mb-6 max-w-4xl mx-auto">
+                    Premium Solutions for <br/><span class="text-primary italic">Every Corner</span> of Your Life
+                </h1>
+<p class="text-gray-500 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+                    From bespoke decorative pieces to professional electrical infrastructure, City Light provides high-end lighting services for modern homes and commercial spaces.
+                </p>
+</div>
+</section>
+<section class="py-12 md:py-24 bg-white">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group card-hover bg-brand-gray p-8 rounded-xl border border-gray-100 flex flex-col h-full">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">candle</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Home Decorative Lighting</h3>
+<p class="text-gray-600 mb-8 flex-grow">Transform your living space with our hand-picked collection of premium chandeliers, pendant lights, and wall sconces.</p>
+<a class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="https://wa.me/919461378775">
+                            Learn more <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="group card-hover bg-brand-gray p-8 rounded-xl border border-gray-100 flex flex-col h-full">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">inventory_2</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Electrical Item Supply</h3>
+<p class="text-gray-600 mb-8 flex-grow">One-stop shop for high-quality switches, cables, breakers, and conduits from the world's most trusted electrical brands.</p>
+<a class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="https://wa.me/919461378775">
+                            Request catalog <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="group card-hover bg-brand-gray p-8 rounded-xl border border-gray-100 flex flex-col h-full">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Lighting Consultation</h3>
+<p class="text-gray-600 mb-8 flex-grow">Professional layout planning and luxury lighting design services tailored to your architectural blueprints.</p>
+<a class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="https://wa.me/919461378775">
+                            Book expert <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="group card-hover bg-brand-gray p-8 rounded-xl border border-gray-100 flex flex-col h-full">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">bolt</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Professional Installation</h3>
+<p class="text-gray-600 mb-8 flex-grow">Expert technicians ensuring safe, clean, and efficient installation of all lighting fixtures and electrical systems.</p>
+<a class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="https://wa.me/919461378775">
+                            Get a quote <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="group card-hover bg-brand-gray p-8 rounded-xl border border-gray-100 flex flex-col h-full">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">smart_toy</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Smart Automation</h3>
+<p class="text-gray-600 mb-8 flex-grow">Integration of smart controls and automated dimming systems for modern energy-efficient homes.</p>
+<a class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="https://wa.me/919461378775">
+                            View systems <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="group card-hover bg-brand-gray p-8 rounded-xl border border-gray-100 flex flex-col h-full">
+<div class="w-14 h-14 bg-white rounded-lg flex items-center justify-center mb-6 shadow-sm group-hover:bg-primary group-hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">landscape</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Landscape Lighting</h3>
+<p class="text-gray-600 mb-8 flex-grow">Highlight your gardens, pathways, and facades with premium weatherproof outdoor illumination solutions.</p>
+<a class="flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all" href="https://wa.me/919461378775">
+                            Explore outdoor <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-brand-gray">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="w-full lg:w-1/2">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl">
+<img alt="Premium Interior Lighting" class="w-full h-[500px] object-cover" src="e5.webp"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<span class="text-white/80 text-sm font-medium uppercase tracking-widest">Featured Service</span>
+<h4 class="text-white text-3xl font-bold">Custom LED Design</h4>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-1/2 space-y-8 text-left">
+<h2 class="text-4xl font-black text-brand-dark">Illuminating Luxury with Perfection</h2>
+<p class="text-gray-600 text-lg leading-relaxed">We don't just sell lights; we create atmospheres. Our team of certified designers works closely with you to understand the mood and functionality you desire for your space.</p>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span class="font-semibold">Premium Material Selection</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span class="font-semibold">Energy-Efficient LED Engineering</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">verified</span>
+<span class="font-semibold">5-Year Service Warranty</span>
+</li>
+</ul>
+<div class="pt-4">
+<a class="inline-flex items-center gap-3 bg-primary text-brand-dark px-10 py-5 rounded-full text-lg font-bold hover:scale-105 hover:shadow-lg transition-all" href="https://wa.me/919461378775">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+</svg>
+                                Contact on WhatsApp
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-white text-brand-dark py-20 border-t border-gray-100">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="col-span-1 lg:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<div class="bg-primary p-1.5 rounded-lg text-white">
+<span class="material-symbols-outlined block text-2xl">light_mode</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight">CITY<span class="text-primary">LIGHT</span></h2>
+</div>
+<p class="text-gray-500 mb-8 leading-relaxed">Elevating modern living through sophisticated lighting designs and reliable electrical solutions.</p>
+<!-- Social Media Icons -->
+<div class="flex flex-wrap gap-3">
+<a class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center hover:bg-[#E4405F] transition-colors" href="https://www.instagram.com/citylightssikar" title="Instagram">
+    <i class="fab fa-instagram text-gray-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center hover:bg-[#1877F2] transition-colors" href="https://www.facebook.com/Citylightsikar/" title="Facebook">
+    <i class="fab fa-facebook-f text-gray-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center hover:bg-[#FF0000] transition-colors" href="https://www.youtube.com/@citylightsikar4899" title="YouTube">
+    <i class="fab fa-youtube text-gray-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center hover:bg-[#000000] transition-colors" href="#" title="X (Twitter)">
+    <i class="fab fa-twitter text-gray-900"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6">Services</h4>
+<ul class="space-y-3 text-gray-500">
+<li><a class="hover:text-primary transition-colors" href="#">Decorative Lighting</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Electrical Supply</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Layout Design</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Installation</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6">Quick Links</h4>
+<ul class="space-y-3 text-gray-500">
+<li><a class="hover:text-primary transition-colors" href="#">About City Light</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Projects Portfolio</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Showroom Location</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold mb-6">Contact</h4>
+<div class="space-y-4 text-gray-500">
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                            Bajaj Rd, near shree ram. Coaching, Subhash Chowk, Sikar, Rajasthan 332001
+                        </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">call</span>
+                            +91 9461378775
+                        </p>
+<p class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">mail</span>
+                            citylight@gmail.com
+                        </p>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-gray-100 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-400 text-sm">© 2026 City Light Services. All rights reserved.</p>
+
+</div>
+</div>
+</footer>
+<a class="fixed bottom-8 right-8 z-[60] group flex items-center bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:pr-8 transition-all duration-300" href="https://wa.me/919461378775">
+<svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+</svg>
+<span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap font-bold text-sm ml-0 group-hover:ml-3">Contact via WhatsApp</span>
+</a>
+
+<script>
+    // Mobile Menu Toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(event) {
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        
+        if (!mobileMenu.contains(event.target) && !mobileMenuButton.contains(event.target)) {
+            mobileMenu.classList.add('hidden');
+        }
+    });
+</script>
+
+</body>
+</html>

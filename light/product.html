@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>City Light | Home Electrical Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script id="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#FFD700",
+              "brand-dark": "#1a1a1a",
+              "light-bg": "#ffffff",
+              "surface": "#f9f9f9",
+              "whatsapp": "#25D366"
+            },
+            fontFamily: {
+              "display": ["Manrope", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Manrope', sans-serif; }
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .product-card:hover {
+            box-shadow: 0 10px 40px -10px rgba(255, 215, 0, 0.4);
+            transform: translateY(-4px);
+        }
+        .yellow-glow-focus:focus {
+            box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.3);
+            border-color: #FFD700;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .whatsapp-btn {
+            background-color: #25D366;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+        }
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            background: rgba(0,0,0,0.5);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal-close:hover {
+            background: rgba(255, 215, 0, 0.8);
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body class="bg-light-bg text-slate-800 min-h-screen">
+<nav class="sticky top-0 z-50 bg-white border-b border-slate-100">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-icons text-primary text-3xl">lightbulb</span>
+<span class="text-2xl font-extrabold tracking-tighter uppercase text-brand-dark">City Light</span>
+</div>
+
+<!-- Mobile Menu Button -->
+<button id="mobile-menu-button" class="md:hidden text-brand-dark focus:outline-none">
+    <span class="material-icons text-3xl">menu</span>
+</button>
+
+<nav id="desktop-nav" class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="product.html">Product</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="service.html">Service</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+</nav>
+
+<!-- Mobile Menu (Hidden by default) -->
+<div id="mobile-menu" class="absolute top-20 left-0 w-full bg-white shadow-lg py-4 px-6 hidden md:hidden border-t border-slate-100">
+    <div class="flex flex-col space-y-4">
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+        <a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="product.html">Product</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="service.html">Service</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="about.html">About</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="hidden md:flex items-center">
+<a class="whatsapp-btn text-white px-5 py-2.5 rounded-full flex items-center gap-2.5 font-bold text-xs uppercase tracking-wider" href="https://wa.me/919461378775" target="_blank">
+<svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.748-2.874-2.512-2.96-2.628-.086-.117-.718-.953-.718-1.816 0-.862.451-1.287.612-1.46.161-.173.354-.216.472-.216.117 0 .236 0 .339.005.111.004.259-.042.404.308.145.349.498 1.214.542 1.303.043.089.072.193.013.31-.059.117-.089.191-.177.294-.088.104-.185.231-.264.31-.089.09-.181.188-.078.365.103.177.459.757.984 1.225.677.602 1.248.788 1.425.877.176.088.281.074.384-.045.103-.118.441-.515.559-.691.117-.176.236-.147.398-.088.161.059 1.03.485 1.207.573.176.088.294.132.338.205.045.074.045.426-.1.831zM12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"></path>
+</svg>
+                Chat on WhatsApp
+            </a>
+</div>
+</div>
+</nav>
+
+<!-- Image Modal -->
+<div id="imageModal" class="modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modalImage" src="">
+</div>
+
+<header class="max-w-7xl mx-auto px-6 pt-16 pb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-primary font-bold text-sm uppercase tracking-[0.3em] mb-4 block">Professional Grade</span>
+<h1 class="text-4xl md:text-5xl font-extrabold text-brand-dark mb-4 tracking-tight">Home Electrical <br/> <span class="text-slate-400 font-light">Essentials &amp; Decor</span></h1>
+<p class="text-slate-500 max-w-xl text-lg leading-relaxed">Upgrade your living space with our premium range of decorative lighting, smart fittings, and high-performance electrical modular solutions.</p>
+</div>
+<div class="hidden lg:flex items-center gap-4 text-xs font-bold uppercase tracking-widest text-slate-400">
+<span class="text-primary">New Arrivals</span>
+<div class="h-[2px] w-8 bg-primary"></div>
+<span>2026 Series</span>
+</div>
+</div>
+</header>
+<section class="max-w-7xl mx-auto px-6 mb-12">
+
+<div class="flex gap-3 mt-6 overflow-x-auto pb-2 scrollbar-hide">
+<button class="px-6 py-2 rounded-full bg-primary text-brand-dark text-[11px] font-black uppercase tracking-widest">All Items</button>
+<button class="px-6 py-2 rounded-full bg-surface text-slate-500 border border-slate-100 text-[11px] font-bold uppercase tracking-widest hover:bg-white hover:border-primary hover:text-brand-dark transition-all">Modern Ceiling Fans</button>
+<button class="px-6 py-2 rounded-full bg-surface text-slate-500 border border-slate-100 text-[11px] font-bold uppercase tracking-widest hover:bg-white hover:border-primary hover:text-brand-dark transition-all">Modular Switches</button>
+<button class="px-6 py-2 rounded-full bg-surface text-slate-500 border border-slate-100 text-[11px] font-bold uppercase tracking-widest hover:bg-white hover:border-primary hover:text-brand-dark transition-all">Chandeliers</button>
+<button class="px-6 py-2 rounded-full bg-surface text-slate-500 border border-slate-100 text-[11px] font-bold uppercase tracking-widest hover:bg-white hover:border-primary hover:text-brand-dark transition-all">Wall Sconces</button>
+<button class="px-6 py-2 rounded-full bg-surface text-slate-500 border border-slate-100 text-[11px] font-bold uppercase tracking-widest hover:bg-white hover:border-primary hover:text-brand-dark transition-all">Smart Control</button>
+</div>
+</section>
+<main class="max-w-7xl mx-auto px-6 pb-24">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product 1 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Modern white aerofoil ceiling fan" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="j1.jpg"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="bg-brand-dark text-primary text-[9px] font-black px-2 py-1 rounded uppercase tracking-widest">High Speed</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">AeroFlow DC White</h3>
+<span class="text-base font-black text-brand-dark">₹2999</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Ceiling Fans</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="j1.jpg">Quick View</button>
+</div>
+</div>
+
+<!-- Product 2 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Grand decorative crystal chandelier" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="j2.webp"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">Imperial Gold Crystal</h3>
+<span class="text-base font-black text-brand-dark">₹7040</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Chandeliers</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="j2.webp">Quick View</button>
+</div>
+</div>
+
+<!-- Product 3 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Premium matte black modular switch panel" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVND5ZjXuiggkJSObdrt4MJR_tZjwssVL4vkOiFtedLAwG1yESeCu3b7nQTM0U9sOwpOqNISNymgfyhNteBdukQdtgXF8zt85Js2yXmTUH5vhVm9rGiURJJ4uNjd5GIMmSZvRAHGSSKpI9jYravK7S4wouNDLEfCqztrptx9Wsi-h69O9MEzZR7YhqArY87Z0ZrmqOq8CcZBQRDEUyJs9iuq2Vw_ihUexsV6FHxruLG4TIxal08X_62sgju1q-zg3_UWrzLjZVZ2Y"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+<div class="absolute bottom-3 left-3">
+<span class="bg-primary text-brand-dark text-[9px] font-black px-2 py-1 rounded uppercase tracking-widest">Premium Finish</span>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">Zenith 4-Way Panel</h3>
+<span class="text-base font-black text-brand-dark">₹395</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Modular Switches</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuAVND5ZjXuiggkJSObdrt4MJR_tZjwssVL4vkOiFtedLAwG1yESeCu3b7nQTM0U9sOwpOqNISNymgfyhNteBdukQdtgXF8zt85Js2yXmTUH5vhVm9rGiURJJ4uNjd5GIMmSZvRAHGSSKpI9jYravK7S4wouNDLEfCqztrptx9Wsi-h69O9MEzZR7YhqArY87Z0ZrmqOq8CcZBQRDEUyJs9iuq2Vw_ihUexsV6FHxruLG4TIxal08X_62sgju1q-zg3_UWrzLjZVZ2Y">Quick View</button>
+</div>
+</div>
+
+<!-- Product 4 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Smart wifi dimming module" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4-uxMTYsjeyYsbCgzElrU5ysSDEFUzoD1v5HutHWz4Df-RKRa-UaWHm1kZV73zp6wlgbijIwHSEOP_rhgscyfemQqzKhdn2x-WIqYDQMzLH1ff499zWJjPTbKM0lgpwbRL_gtilKK2gj_sq3lIstHcBapPHq5PM8h3IviEqC6wuMxCAs_jOqR9cRteCPoRhFxaJjEgsB0lNIkqE4tIY9hKUxlH_qP8pvj3HyooK6gqovmr6W8WUEjG4RgtthiZkpjehAKsj8ny_k"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">Smart Dimmer Pro</h3>
+<span class="text-base font-black text-brand-dark">₹695</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Smart Controls</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuA4-uxMTYsjeyYsbCgzElrU5ysSDEFUzoD1v5HutHWz4Df-RKRa-UaWHm1kZV73zp6wlgbijIwHSEOP_rhgscyfemQqzKhdn2x-WIqYDQMzLH1ff499zWJjPTbKM0lgpwbRL_gtilKK2gj_sq3lIstHcBapPHq5PM8h3IviEqC6wuMxCAs_jOqR9cRteCPoRhFxaJjEgsB0lNIkqE4tIY9hKUxlH_qP8pvj3HyooK6gqovmr6W8WUEjG4RgtthiZkpjehAKsj8ny_k">Quick View</button>
+</div>
+</div>
+
+<!-- Product 5 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Decorative brass wall sconce" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy2jzJme6t3B27RwBqH0thiQHH7X-DNEDez0P9EllWhptIZkhk4OvzvjVsWqJUFKeFo2Nr6cTLsShSf0eNesx3Ogdskuk_8iaf-9DylZz7dDWG-YopK_MTYOHSojXI33uvlxD1JxU5aNZfBkQPs3NooYFIW5iIHUXwOZS907-J6fnmLg5ai96PBN0WcnLvnvOWKHtWOywvyQUsO1WLM_0oyAz5Cy9dxEFXQ0iT__zGscTex_vDGQ4H_HK4K8xkuDB-OkdGzZ78L_M"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">Brushed Brass Sconce</h3>
+<span class="text-base font-black text-brand-dark">₹1115</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Wall Lighting</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuAy2jzJme6t3B27RwBqH0thiQHH7X-DNEDez0P9EllWhptIZkhk4OvzvjVsWqJUFKeFo2Nr6cTLsShSf0eNesx3Ogdskuk_8iaf-9DylZz7dDWG-YopK_MTYOHSojXI33uvlxD1JxU5aNZfBkQPs3NooYFIW5iIHUXwOZS907-J6fnmLg5ai96PBN0WcnLvnvOWKHtWOywvyQUsO1WLM_0oyAz5Cy9dxEFXQ0iT__zGscTex_vDGQ4H_HK4K8xkuDB-OkdGzZ78L_M">Quick View</button>
+</div>
+</div>
+
+<!-- Product 6 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Modern circular LED ceiling light" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0_xiuAsacmiJKdlW5OvocTUfe-8Dt-lzYwCoombjUoeOkWJB4hUAcs3zvvsSXKCR8wafqf58dqoJn0lLB6Dt6DZw6lfkDsHQyEQspG6elRHwUl6L0GNNP5THHOeL00OowWcFq5hudHZKbQiatGBEvGxKrUDNGtuymn45JtKb9MgGpGap4B3DZCMSNccBkqfh19jExp6XIE_dz0FwEC-Jt3yeF1psVgWqC6f8k7TsPxddeV8e9F_0bkpEPRa5J_DrNiW7wx-JLDKg"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">Halo Ring LED</h3>
+<span class="text-base font-black text-brand-dark">₹9180</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Surface Lights</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuC0_xiuAsacmiJKdlW5OvocTUfe-8Dt-lzYwCoombjUoeOkWJB4hUAcs3zvvsSXKCR8wafqf58dqoJn0lLB6Dt6DZw6lfkDsHQyEQspG6elRHwUl6L0GNNP5THHOeL00OowWcFq5hudHZKbQiatGBEvGxKrUDNGtuymn45JtKb9MgGpGap4B3DZCMSNccBkqfh19jExp6XIE_dz0FwEC-Jt3yeF1psVgWqC6f8k7TsPxddeV8e9F_0bkpEPRa5J_DrNiW7wx-JLDKg">Quick View</button>
+</div>
+</div>
+
+<!-- Product 7 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Modern decorative glass pendant light" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApCqfmNv4elTulH1fNVB5KSXholN0_vfrSlGgy-EYdAIZHmzzN6u9E4TfA1AFilgarZpQWcwfefE0oYAmpTuBEmG2RE9QlaqMzIt9wrCJfmpKbrNToMcCk4HgMM2vZ7bcEt0JQ7Ap5d-fYw-0AHl1enhNQ0paO7dEnwjU80EZt_pLni1Bjs0SdD_12yistELxG9mmf2dSQSQRc3EAQPFfebUp53SQuEfrvas-suEnUkd-ESGyPWOY81Y3CaiTTx3f4z1UweeZEevo"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">Prism Glass Drop</h3>
+<span class="text-base font-black text-brand-dark">₹2210</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Pendant Lighting</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuApCqfmNv4elTulH1fNVB5KSXholN0_vfrSlGgy-EYdAIZHmzzN6u9E4TfA1AFilgarZpQWcwfefE0oYAmpTuBEmG2RE9QlaqMzIt9wrCJfmpKbrNToMcCk4HgMM2vZ7bcEt0JQ7Ap5d-fYw-0AHl1enhNQ0paO7dEnwjU80EZt_pLni1Bjs0SdD_12yistELxG9mmf2dSQSQRc3EAQPFfebUp53SQuEfrvas-suEnUkd-ESGyPWOY81Y3CaiTTx3f4z1UweeZEevo">Quick View</button>
+</div>
+</div>
+
+<!-- Product 8 -->
+<div class="group product-card relative flex flex-col bg-white border border-slate-100 rounded-2xl overflow-hidden p-4">
+<div class="relative aspect-square overflow-hidden rounded-xl bg-surface flex items-center justify-center p-6 mb-5">
+<img alt="Matte black high-speed ceiling fan" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="f1.jpg"/>
+<div class="absolute top-3 right-3">
+<button class="w-9 h-9 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-slate-400 hover:text-primary shadow-sm transition-colors">
+<span class="material-icons text-lg">favorite_border</span>
+</button>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-brand-dark tracking-tight">Vortex Stealth Black</h3>
+<span class="text-base font-black text-brand-dark">₹2175</span>
+</div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Ceiling Fans</p>
+<button class="w-full mt-4 py-3 bg-white hover:bg-primary border border-slate-200 hover:border-primary rounded-xl font-bold text-[11px] tracking-[0.2em] uppercase transition-all duration-300 quick-view-btn" data-image="f1.jpg">Quick View</button>
+</div>
+</div>
+</div>
+<div class="mt-20 flex flex-col items-center gap-6">
+<div class="h-[2px] w-full max-w-sm bg-slate-100 relative overflow-hidden">
+<div class="absolute inset-y-0 left-0 w-1/3 bg-primary"></div>
+</div>
+<button class="px-12 py-4 border-2 border-primary text-brand-dark rounded-xl font-black uppercase tracking-[0.2em] text-[11px] hover:bg-primary transition-all shadow-sm">
+            Explore Full Catalog
+        </button>
+<p class="text-slate-400 text-[10px] font-bold uppercase tracking-widest">Displaying 8 of 214 high-quality electrical items</p>
+</div>
+</main>
+<footer class="bg-surface border-t border-slate-100 py-16">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-6">
+<div class="flex items-center gap-2">
+<span class="material-icons text-primary text-2xl">lightbulb</span>
+<span class="text-xl font-extrabold uppercase text-brand-dark">City Light</span>
+</div>
+<p class="text-sm text-slate-500 leading-relaxed font-medium">Your trusted partner for modern electrical fittings and decorative lighting solutions. Excellence in every wire since 1994.</p>
+<!-- Social Media Icons -->
+<div class="flex flex-wrap gap-3 pt-4">
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#E4405F] transition-colors" href="#" title="Instagram">
+    <i class="fab fa-instagram text-slate-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#1877F2] transition-colors" href="#" title="Facebook">
+    <i class="fab fa-facebook-f text-slate-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#FF0000] transition-colors" href="#" title="YouTube">
+    <i class="fab fa-youtube text-slate-900"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 flex items-center justify-center hover:bg-[#000000] transition-colors" href="#" title="X (Twitter)">
+    <i class="fab fa-twitter text-slate-900"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-black text-[11px] text-brand-dark uppercase tracking-widest mb-8">Quick Navigation</h4>
+<ul class="space-y-4 text-sm font-bold text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Modular Range</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">LED Solutions</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Ceiling Fans</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Electrical Safety</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-black text-[11px] text-brand-dark uppercase tracking-widest mb-8">Customer Care</h4>
+<ul class="space-y-4 text-sm font-bold text-slate-500">
+<li><a class="hover:text-primary transition-colors" href="#">Installation Support</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Track Your Order</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Dealer Network</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contact Expert</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-black text-[11px] text-brand-dark uppercase tracking-widest mb-8">Project Inquiries</h4>
+<p class="text-xs text-slate-400 mb-4 font-medium uppercase tracking-widest">Bulk orders &amp; architectural consultancy.</p>
+<div class="flex">
+<input class="bg-white border-slate-200 border rounded-l-xl py-2 px-4 w-full focus:ring-1 focus:ring-primary focus:border-primary text-sm" placeholder="Your Email" type="email"/>
+<button class="bg-primary text-brand-dark px-5 rounded-r-xl hover:shadow-lg transition-all">
+<span class="material-icons text-lg">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 mt-16 pt-8 border-t border-slate-100 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] text-slate-400 uppercase tracking-[0.2em] font-bold">
+<p>© 2026 City Light Electrical Shop. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-brand-dark" href="#">Privacy</a>
+<a class="hover:text-brand-dark" href="#">Terms</a>
+<a class="hover:text-brand-dark" href="#">Catalog</a>
+</div>
+</div>
+</footer>
+
+<script>
+    // Mobile Menu Toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(event) {
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        
+        if (!mobileMenu.contains(event.target) && !mobileMenuButton.contains(event.target)) {
+            mobileMenu.classList.add('hidden');
+        }
+    });
+
+    // Image Modal Functionality
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.getElementById('modalImage');
+    const closeModal = document.querySelector('.modal-close');
+
+    // Get all Quick View buttons
+    const quickViewButtons = document.querySelectorAll('.quick-view-btn');
+
+    // Add click event to each Quick View button
+    quickViewButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            const imageUrl = this.getAttribute('data-image');
+            modalImg.src = imageUrl;
+            modal.style.display = 'flex';
+        });
+    });
+
+    // Close modal when clicking X
+    closeModal.addEventListener('click', function() {
+        modal.style.display = 'none';
+    });
+
+    // Close modal when clicking outside the image
+    modal.addEventListener('click', function(event) {
+        if (event.target === modal) {
+            modal.style.display = 'none';
+        }
+    });
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+            modal.style.display = 'none';
+        }
+    });
+</script>
+
+</body>
+</html>

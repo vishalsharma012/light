@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About City Light - Premium Lighting Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Font Awesome for social icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2b90d",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221e10",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .gold-frame {
+            border: 1px solid #f2b90d;
+            padding: 8px;
+            background: white;
+            transition: all 0.3s ease;
+        }
+        .gold-frame:hover {
+            box-shadow: 0 10px 25px -5px rgba(242, 185, 13, 0.2);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#181611] dark:text-white">
+<header class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-gray-100 dark:bg-background-dark/80 dark:border-[#3a3528]">
+<div class="max-w-7xl mx-auto px-4 md:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-1.5 rounded-lg text-white">
+<span class="material-symbols-outlined block text-2xl">light_mode</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tight text-brand-dark dark:text-white">CITY<span class="text-primary">LIGHT</span></h1>
+</div>
+
+<!-- Mobile Menu Button -->
+<button id="mobile-menu-button" class="md:hidden text-[#181611] dark:text-white focus:outline-none">
+    <span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+
+<nav id="desktop-nav" class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="product.html">Products</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="service.html">Service</a>
+<a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="about.html">About</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+</nav>
+
+<!-- Mobile Menu (Hidden by default) -->
+<div id="mobile-menu" class="absolute top-20 left-0 w-full bg-white dark:bg-background-dark shadow-lg py-4 px-8 hidden md:hidden border-t border-gray-100 dark:border-[#3a3528]">
+    <div class="flex flex-col space-y-4">
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="index.html">Home</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="product.html">Products</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="service.html">Service</a>
+        <a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="about.html">About</a>
+        <a class="text-sm font-semibold hover:text-primary transition-colors" href="contact.html">Contact</a>
+    </div>
+</div>
+
+<div class="hidden md:flex items-center gap-6">
+<a href="product.html">
+    <button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-[#181611] text-sm font-bold tracking-[0.015em] hover:bg-opacity-90 transition-all">
+                    Shop Now
+                </button>
+</a>
+</div>
+</div>
+</div>
+</header>
+<main class="flex flex-col">
+<section class="max-w-[1200px] mx-auto w-full px-4 sm:px-10 pt-10 pb-16">
+<div class="@container">
+<div class="flex min-h-[420px] flex-col gap-6 bg-cover bg-center bg-no-repeat rounded-xl items-center justify-center p-8 overflow-hidden relative" data-alt="Modern architectural lighting in a sleek interior space" style='background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5)), url("a1.avif");'>
+<div class="flex flex-col gap-4 text-center max-w-2xl relative z-10">
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-sm">Established 1998</span>
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl">
+                            Illuminating Life with Art and Precision
+                        </h1>
+<p class="text-white/90 text-lg font-light leading-relaxed">
+                            For over 25 years, we have been crafting the atmosphere of premium spaces across the globe.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[800px] mx-auto w-full px-6 py-12">
+<div class="text-center mb-12">
+<h2 class="text-[#181611] dark:text-white tracking-light text-[40px] font-bold leading-tight pb-6">The History of City Light</h2>
+<div class="w-16 h-1 bg-primary mx-auto mb-8 rounded-full"></div>
+</div>
+<div class="space-y-6">
+<p class="text-[#181611] dark:text-gray-300 text-lg font-normal leading-relaxed text-center italic">
+                    "Light is the first element of design; without it, there is no color, form, or texture."
+                </p>
+<p class="text-[#181611] dark:text-gray-300 text-base font-normal leading-relaxed text-center">
+                    Founded in 1998, City Light began as a small boutique workshop in the heart of the design district. Our founders, a team of lighting engineers and interior architects, shared a singular vision: to treat light not just as a utility, but as the soul of a building.
+                </p>
+<p class="text-[#181611] dark:text-gray-300 text-base font-normal leading-relaxed text-center">
+                    As technology evolved, so did we. We were early adopters of sustainable LED technology, blending it seamlessly with traditional glassblowing and metalworking techniques. Today, our pieces hang in luxury hotels, high-end residences, and modern workspaces worldwide.
+                </p>
+</div>
+<div class="mt-16 bg-white dark:bg-[#2c2716] p-8 rounded-xl border border-[#f5f3f0] dark:border-[#3a3528] shadow-sm">
+<div class="grid grid-cols-[40px_1fr] gap-x-4">
+<div class="flex flex-col items-center gap-1 pt-1">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">storefront</span>
+</div>
+<div class="w-[1px] bg-primary/30 h-10 grow"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<p class="text-[#181611] dark:text-white text-lg font-bold leading-normal">Foundation</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-base">1998 — Our first heritage showroom opens, focusing on bespoke crystal chandeliers.</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-[1px] bg-primary/30 h-2"></div>
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">lightbulb</span>
+</div>
+<div class="w-[1px] bg-primary/30 h-10 grow"></div>
+</div>
+<div class="flex flex-1 flex-col pb-8">
+<p class="text-[#181611] dark:text-white text-lg font-bold leading-normal">The LED Revolution</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-base">2010 — Pioneered ultra-warm LED technology that mimics the glow of incandescent light.</p>
+</div>
+<div class="flex flex-col items-center gap-1">
+<div class="w-[1px] bg-primary/30 h-2"></div>
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">public</span>
+</div>
+</div>
+<div class="flex flex-1 flex-col">
+<p class="text-[#181611] dark:text-white text-lg font-bold leading-normal">Global Presence</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-base">2023 — Opening of our international design hubs in Milan, Tokyo, and New York.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto w-full px-4 sm:px-10 py-20 bg-primary/5 dark:bg-primary/10 rounded-3xl my-10">
+<div class="grid md:grid-cols-2 gap-10">
+<div class="bg-white dark:bg-background-dark p-10 rounded-2xl shadow-sm border border-primary/20 flex flex-col items-center text-center">
+<div class="size-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary">auto_awesome</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 text-[#181611] dark:text-white">Our Mission</h3>
+<p class="text-[#8a8060] dark:text-gray-300 leading-relaxed">
+                        To empower architects and homeowners by providing lighting solutions that balance aesthetic beauty with technological efficiency, creating spaces that feel as good as they look.
+                    </p>
+</div>
+<div class="bg-white dark:bg-background-dark p-10 rounded-2xl shadow-sm border border-primary/20 flex flex-col items-center text-center">
+<div class="size-16 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-4xl text-primary">visibility</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 text-[#181611] dark:text-white">Our Vision</h3>
+<p class="text-[#8a8060] dark:text-gray-300 leading-relaxed">
+                        To become the world's most trusted curator of premium lighting, recognized for our commitment to sustainable craftsmanship and innovative luxury design.
+                    </p>
+</div>
+</div>
+</section>
+<section class="max-w-[1200px] mx-auto w-full px-4 sm:px-10 pb-20">
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="md:w-1/2">
+<h2 class="text-3xl font-bold mb-6 text-[#181611] dark:text-white">Visit Our Flagship Showroom</h2>
+<p class="text-[#181611] dark:text-gray-300 text-lg mb-8">
+                        Experience our collections in person. Our design consultants are available to help you find the perfect lighting for your next project.
+                    </p>
+<div class="flex flex-col gap-4 mb-8">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<span class="font-medium">Bajaj Rd, near shree ram. Coaching, Subhash Chowk, Sikar, Rajasthan 332001</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">schedule</span>
+<span class="font-medium">Mon - Sat: 10:00 AM - 7:00 PM</span>
+</div>
+</div>
+<a href="https://wa.me/919461378775"><button class="bg-[#181611] dark:bg-primary text-white dark:text-[#181611] px-8 py-4 rounded-lg font-bold hover:opacity-90 transition-all flex items-center gap-2">
+                        Book a Consultation
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button></a>
+</div>
+<div class="md:w-1/2 w-full">
+<div class="grid grid-cols-2 gap-4 h-[500px]">
+<div class="rounded-xl overflow-hidden bg-gray-200" data-alt="Modern showroom interior featuring pendant lights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC4K1FlHpUDz9f70CZhIMrq5p3Ae6bD6woSTabHdzyjyqMgDF6cSXsyjxkpv_h_ZYN8Ks17DCJa7jRe8nBMaXOW-NRlW_oEmyujU4F3wEypesCdYmBQjtop3q5r7ql7cVmAttUb3LAQKthmIx__Z8M2lqkkcrHM9YK3B3sfJmDpZeKtFMxJrLYBLQoQEzylvPekFqHj90PfPyYtqrWUQMORE2rtWYPOxBVyTfwRKLby87GhyfCCJaaBIrh8NPwlN5M5av1vK_d6nVM'); background-size: cover; background-position: center;">
+</div>
+<div class="flex flex-col gap-4">
+<div class="h-1/2 rounded-xl overflow-hidden bg-gray-200" data-alt="Minimalist desk lamp in showroom" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCisO75hRKk0K7mrEuXjD43y-UXyTkNWM6HGGANwYpwl-g8g0R_3QQ5OPQVi4C5F6V2huDbUkGw8wFxrAvOgvqIs8aQKG0JlbDSdjFJVd4GbY8KWYFlyDtY4yCG600EjU0Lm6TOy5eEaPcXlFkpbf00TtbZA_XR2pCFP32cVFyt9xJ0lGLILfuiETzKNMVAJuhDUPsVTiTsVUUdj5Cqz4pCwGrLHyvCIW9jSPD2UKrZv6ACoRJs9sWQN_OUam3OI5n2BFNG4IaoZ-A'); background-size: cover; background-position: center;">
+</div>
+<div class="h-1/2 rounded-xl overflow-hidden bg-gray-200" data-alt="Luxury lighting installation details" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAi9QblHh3ohRTknlfbj2CmKgUp7WeOza1tIZ_RWxnD3kXTK64jCiNQ0dqEomGXU-_iMaCj7ay0Hu8EeSXurhm_A8D8kOK5Hr4eVog3gElErGxzgnX6yO4iZ-VGasCuR9uT4eghNuUIB52g2S4SGs0LJzOSdJb7AWLsNhS38JOFDqygPo0ugkAQFHNE-YpcXTh-4NHT6WDGp8pZ0OZ4WnE-MzYGQa9F8drcPMQpy2SJ2OL0Q9dSmv4T_3XsxiCmUNzBhiq4EULMtEs'); background-size: cover; background-position: center;">
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-white dark:bg-background-dark py-20 border-t border-[#f5f3f0] dark:border-[#3a3528]">
+<div class="max-w-[1200px] mx-auto px-4 sm:px-10">
+<div class="text-center mb-16">
+<h2 class="text-[#181611] dark:text-white text-4xl font-extrabold mb-4 inline-block relative">
+                Meet Our Professional Team
+                <span class="absolute bottom-[-10px] left-0 w-full h-1 bg-primary rounded-full"></span>
+</h2>
+<p class="text-[#8a8060] dark:text-gray-400 mt-8 max-w-2xl mx-auto">The experts behind our innovative lighting solutions, from concept design to professional installation.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Design Team" class="w-full h-full object-cover hover:grayscale-0 transition-all duration-500" src="team.jpg"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Design Strategy</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Architectural Team</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Consultancy Team" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="c1.jpg"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Client Relations</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Sales Executive Team</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Engineering Team" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="c2.webp"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Technical Support</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Electrical Engineering</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Project Management" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr8OayZ3ahNXUciqOGjWGBk_jw-_R7Rgn67mu9D-t6T7aNia04rdlZ3JIWbSO-r0KkmC4dGnCHQwtk2A2NM3GYyDIfo-YkBCOz7sDZ17qT0M8f2H7qAR2XG-lGwliBJuxD_aGjbVQuZ1p2I26H0Zy1bU5OjH0qSbXHkB7xIe1qz5OB6p7caHMUx9eJ7t4qGSpMZYH60-AeZtbtFLyDZK6af4Eub-_kVC2bFzFvP8Yp5VsJX_3N3ONvl6GSnbo4vCRmXigaQhAisfQ"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Logistics Manager</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Project Coordination</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Installer Team" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="p1.webp"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Lead Installers</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Field Operations</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Corporate Team" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtrOtWh_bXBHD1VYeeqDL7RWenLa1iYT6DbX-bu-G3Qm5njsyM0eIucjvlqwoeGCOypJJqLbi1hehbbwyVmsJroi2yleTPaRohG3f5-aZmxJZD6ftA7qA72lgCllojuvcZ2DfMVcwUJGgkyaCKhHh5Y94j318gVYeq1P_Clf9gDgy-xlW51Yna4IH2YhxOQ1NzTeWag57aMwpVUm9VZ4vWsuBZweun3x28SnxL9noJMraRI4y3hQm-3z6isqaGw51d4YZUecmm1YA"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Strategic Planning</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Leadership Group</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Showroom Staff" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAN259ipwocPGz1xxsaY4TC_7log1Rzub6d4SPVM7G9Bc1HsM6gCdcrtyy9STpNujYasFc9r2RcM45KeTs-OQjCqS-F2gEHzC_6S5acNq3uInmQI3FcCkCnxidpPcNwMiyN_zu8_d8ysMQB-81q654cF2oNevrUHnTBfxAnCAuHOSWT7RM8cUgCbqyw8VYOigFx6r0Upc-IqTHjnwBc-yP0MH1kzEGvBZ7TcpFz8VzBIBwgIjnMThbzqLMmOnc6gZy3jq2INbzFGc"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Showroom Experts</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Customer Experience</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Sustainability Team" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj9sNT9H-CsAkwfO_uzMZXX4BaNCJH11Z4XVZBdQW1mg2eeaEXf_D71GwBWRBHKgp_D-ng5Jq051bq3YH3ff0sClyQBPNLBZorEplY3H96htvBhGebQ4X0_e0e0-_jxlXsaOBryXY64d-QBRDNrbGC7sFQLTS59kqT1OBll3LKpNJXDXPgt9GpS6nJpBWP3H-U-Ks6acmXS37MV3ull-veIk3vtyEzNZIorYxiu66dAbvLOiHmNLwmwOlAPtapDPFafUe-l1ay_lE"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Eco-Consultancy</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Sustainable Design</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Tech Hub" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9ATqDZTtSirc9zLlSz2JtWpkWDV4dgWsa1ISDl6X4J_2VhPK2MSB7XSI89b1KHXc9Cln7xfoI2wMFqoEAPB06EkFMBg698741MYhXOwyD_N0oi3X_tLCV8qrjRnhnGs-DblvhBZrA16JfGpbks_5u0lX2HvLEnUxFFZInMogKZ7DbjZRUnuW-TGAib4jcG6BDACgv-A941nOWtpHjRmns5YeU1SkSTrTUNZ_OXRdNEzJbgSKZZ9wmrCq69UTDEaJVeIsuldhRNJ8"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Smart Systems</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">IoT Specialists</p>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="gold-frame dark:bg-[#1a170d]">
+<div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+<img alt="Global Operations" class="w-full h-full object-cover  hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRC89dPQrFv-CpfbDRnyuRL7UxvBsior87T2EvMdCWljArGdGE0pEVJVQGvVvl_hdqVrEqcZhpZgUI6YQ1mUovD0olpvLV4CbjRR8DDZwLe4kUVQ8iwtloSeBHRkc33LO3n8YWRV5SiRMbhGE986HQeZX1Yon9ylzNy7DyORcGpP-KFM--FwX_oUkgQOdEaJ6BFg0T27EC_Zvqz8h-vmcODZvlNBy3tvgW0utF6y4KQdbwIakXyFvsP5GW0LX4J1pS7cXzJB2dOmg"/>
+</div>
+</div>
+<div class="text-center">
+<p class="text-[#181611] dark:text-white font-bold text-sm">Quality Assurance</p>
+<p class="text-[#8a8060] dark:text-gray-400 text-xs">Standards &amp; Testing</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-white dark:bg-background-dark border-t border-[#f5f3f0] dark:border-[#3a3528] py-16">
+<div class="max-w-[1200px] mx-auto px-4 sm:px-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 text-primary mb-6">
+<div class="size-6">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-[#181611] dark:text-white text-xl font-bold">City Light</h2>
+</div>
+<p class="text-[#8a8060] dark:text-gray-400 text-sm leading-relaxed mb-6">
+                        Exquisite lighting solutions for those who appreciate the finer details of design and efficiency.
+                    </p>
+<!-- Social Media Icons -->
+<div class="flex flex-wrap gap-3">
+<a class="w-10 h-10 rounded-full bg-[#f5f3f0] dark:bg-[#1a170d] flex items-center justify-center hover:bg-[#E4405F] transition-colors" href="#" title="Instagram">
+    <i class="fab fa-instagram text-[#8a8060] dark:text-gray-400"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-[#f5f3f0] dark:bg-[#1a170d] flex items-center justify-center hover:bg-[#1877F2] transition-colors" href="#" title="Facebook">
+    <i class="fab fa-facebook-f text-[#8a8060] dark:text-gray-400"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-[#f5f3f0] dark:bg-[#1a170d] flex items-center justify-center hover:bg-[#FF0000] transition-colors" href="#" title="YouTube">
+    <i class="fab fa-youtube text-[#8a8060] dark:text-gray-400"></i>
+</a>
+<a class="w-10 h-10 rounded-full bg-[#f5f3f0] dark:bg-[#1a170d] flex items-center justify-center hover:bg-[#000000] transition-colors" href="#" title="X (Twitter)">
+    <i class="fab fa-twitter text-[#8a8060] dark:text-gray-400"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-[#181611] dark:text-white">Shop</h4>
+<ul class="space-y-4 text-sm text-[#8a8060] dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Indoor Lighting</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Outdoor Lighting</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Smart Systems</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">New Arrivals</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-[#181611] dark:text-white">Support</h4>
+<ul class="space-y-4 text-sm text-[#8a8060] dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Shipping &amp; Returns</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Warranty Info</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-[#181611] dark:text-white">Newsletter</h4>
+<p class="text-sm text-[#8a8060] dark:text-gray-400 mb-4">Stay updated with the latest trends.</p>
+<div class="flex gap-2">
+<input class="flex-1 rounded-lg border-[#e6e3db] dark:border-[#3a3528] bg-[#f5f3f0] dark:bg-[#1a170d] text-sm focus:ring-primary focus:border-primary" placeholder="Email address" type="email"/>
+<button class="bg-primary text-[#181611] px-4 py-2 rounded-lg font-bold text-sm">Join</button>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-[#f5f3f0] dark:border-[#3a3528] text-center text-xs text-[#8a8060]">
+                © 2026 City Light International. All rights reserved. Designed for Excellence.
+            </div>
+</div>
+</footer>
+<a class="fixed bottom-8 right-8 z-[60] group flex items-center bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:pr-8 transition-all duration-300" href="https://wa.me/919461378775">
+<svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+</svg>
+<span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap font-bold text-sm ml-0 group-hover:ml-3">Contact via WhatsApp</span>
+</a>
+
+<script>
+    // Mobile Menu Toggle
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', function(event) {
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        
+        if (!mobileMenu.contains(event.target) && !mobileMenuButton.contains(event.target)) {
+            mobileMenu.classList.add('hidden');
+        }
+    });
+</script>
+
+</body>
+</html>
